@@ -45,10 +45,14 @@ in a normal folder such as Documents, not Program Files.
 
 To start it at login, run `install_startup.ps1` (`-Remove` undoes it).
 
-## Building
+## Building from source (optional)
 
-Install the Visual Studio Build Tools with the "Desktop development with C++"
-workload, then run `build.cmd`. It produces three programs in `build\`:
+You do not need this section to use the overlay: the exe above runs on its
+own, with no Visual Studio or other runtime installed. Build only if you want
+to change the code.
+
+Install the free Visual Studio Build Tools with the "Desktop development with
+C++" workload, then run `build.cmd`. It produces three programs in `build\`:
 
 - `lyrics_overlay.exe`: the overlay
 - `lyrics_console.exe`: prints the current line in a console, for testing
