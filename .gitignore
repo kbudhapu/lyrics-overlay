@@ -1,2 +1,4 @@
-# Compiled programs, plus the settings, log and downloaded lyrics they write.
-build/
+# Build output, plus the settings, log and downloaded lyrics the programs
+# write. Only the overlay exe itself is kept, as a ready-to-run download.
+build/*
+!build/lyrics_overlay.exe

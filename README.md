@@ -17,7 +17,11 @@ Spotify desktop app is currently playing, with the next line beneath it.
 
 ## Using it
 
-Run `lyrics_overlay.exe`. It sits in the system tray and shows the box while
+Download [`build/lyrics_overlay.exe`](build/lyrics_overlay.exe) and run it;
+nothing else needs installing. Windows SmartScreen warns the first time
+because the exe is not code-signed: choose "More info", then "Run anyway".
+
+It sits in the system tray and shows the box while
 Spotify is playing a song that has timed lyrics; otherwise the box is hidden.
 
 Hover over the box to reveal its controls:
